@@ -1,0 +1,2 @@
+{"timestamp":"2026-04-17 02:00:01.000","eventMessage":"Service exited with abnormal code: 0","processID":12345,"subsystem":"com.apple.xpc.launchd"}
+{"timestamp":"2026-04-16 02:00:01.000","eventMessage":"Service exited with abnormal code: 1","processID":12344,"subsystem":"com.apple.xpc.launchd"}

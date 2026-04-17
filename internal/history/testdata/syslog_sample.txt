@@ -1,0 +1,5 @@
+Apr 17 02:00:01 myhost CRON[12345]: (marc) CMD (/usr/local/bin/backup-db.sh)
+Apr 17 02:00:01 myhost CRON[12346]: (marc) CMD (/usr/local/bin/log-rotate.sh)
+Apr 16 02:00:01 myhost CRON[12300]: (marc) CMD (/usr/local/bin/backup-db.sh)
+Apr 15 02:00:01 myhost CRON[12200]: (marc) CMD (/usr/local/bin/backup-db.sh)
+Apr 17 03:00:01 myhost CRON[12350]: (root) CMD (/usr/bin/some-root-job)

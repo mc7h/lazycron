@@ -1,0 +1,32 @@
+docs/
+
+# Binaries
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+lazycron
+
+# Test binary
+*.test
+
+# Coverage
+*.out
+coverage.html
+
+# Build output
+/dist/
+/bin/
+
+# Go workspace
+go.work
+go.work.sum
+
+# Environment
+.env
+.env.local
+
+# OS
+.DS_Store
+Thumbs.db
